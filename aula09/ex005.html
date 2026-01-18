@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros passos com DOM</title>
+    <style>
+        body{
+            background: rgb(85, 167, 211);
+            color: white;
+            font: normal 18pt Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Iniciando estudos com DOM</h1>
+    <p>Aqui vai o resultado</p>
+    <P>Aprendendo a usar <strong>DOM</strong> em JavaScript.</P>
+    <div id="msg">Clique em mim</div>
+
+    <script>
+        var corpo = window.document.body
+        var p1 = window.document.getElementsByTagName('p')[1]// se quiser o primeiro paragrafo seleciona 0 se quiser o segundo 1...etc
+        /* window.document.write('Está escrito assim: ' + p1.innerText) //vai mostrar o texto que estiver dentro do primeiro parágrafo
+        corpo.style.background = 'black'
+        p1.style.color = 'purple'
+        
+        var d = window.document.getElementById('msg')
+       // window.alert(p1.innerHTML) //innerText mostra apenas o texto innerHTML mostra igualzinho o HTML ate as filhas
+       d.style.background = 'green'
+       d.innerText ='Estou aguardando...'*/
+         var d = window.document.querySelector('div#msg')//bom para alterações
+         d.style.background = 'purple'
+    </script>
+</body>
+</html>

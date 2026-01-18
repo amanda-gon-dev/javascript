@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>País</title>
+</head>
+<body>
+    <h1>Controle de Imigração</h1>
+    Qual o seu país? <input class="txt1">
+    <input type="button" value="Verificar" onclick="inspecionar()">
+    <div id="res">
+
+    </div>
+        <script>
+            function inspecionar(){
+                var txt = window.document.getElementsByClassName('txt1')[0].value;
+                 var res = window.document.getElementById('res');
+                 res.innerHTML = `<p>Vivendo em <strong>${txt}</strong></p>`;
+                if (txt == 'Brasil'){
+                    res.innerHTML += `<p>Você é <strong>Brasileiro!</strong></p>`;
+                }else{
+                    res.innerHTML += `<p>Você é <strong>Estrangeiro!</strong></p>`;
+                }
+            }
+        </script>
+   
+</body>
+</html>

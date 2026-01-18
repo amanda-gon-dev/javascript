@@ -1,0 +1,25 @@
+body {
+    background: rgb(195, 140, 246);
+    font: normal 15pt Arial;
+}
+header {
+    color: white;
+    text-align: center; /*centraliza o texto*/
+}
+section {
+    background: white;
+    border-radius: 10px;/*Ficar com a borda arredondada*/
+    padding: 15px;/*espaço na borda*/
+    width: 500px;/*largura fixa*/
+    margin: auto; /*o auto centraliza*/
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.362);/*deixar uma sombra nessa div*/
+}
+div {
+    text-align: center;
+    padding: 8px;
+}
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;/*ficar italico*/
+}
